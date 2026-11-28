@@ -17,6 +17,12 @@
           "enabled": true
         },
         {
+          "name": "filmo.to",
+          "url": "https://filmo.to/",
+          "logo": "./logo/movies_shows/filmoto.png",
+          "enabled": true
+        },
+        {
           "name": "Netzkino",
           "url": "https://www.netzkino.de/",
           "logo": "./logo/movies_shows/netzkino.png",

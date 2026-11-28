@@ -186,8 +186,14 @@
         },
         {
           "name": "AnimeDrive",
-          "url": "https://animedrive.cc/",
+          "url": "https://animedrive.in/",
           "logo": "./logo/anime/animedrive.png",
+          "enabled": true
+        },
+        {
+          "name": "HindiAnimeZone",
+          "url": "https://hindianimeszone.com/",
+          "logo": "./logo/anime/hindianimezone.png",
           "enabled": true
         },
         {
