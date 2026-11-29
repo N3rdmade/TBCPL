@@ -18,7 +18,7 @@
         },
         {
           "name": "Alooytv",
-          "url": "https://fitnur.com/",
+          "url": "https://fitnur.net/",
           "logo": "./logo/movies_shows/alooytv.png",
           "enabled": true
         },
@@ -54,7 +54,7 @@
         },
         {
           "name": "carateen",
-          "url": "https://topcinemaa.tv/",
+          "url": "https://topcinema.cam/",
           "logo": "./logo/movies_shows/topcinema.png",
           "status": "new",
           "enabled": true
