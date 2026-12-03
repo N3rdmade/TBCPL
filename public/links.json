@@ -313,7 +313,7 @@
       "sites": [
         {
           "name": "MangaBall",
-          "url": "https://mangaball.com/",
+          "url": "https://mangaball.net/",
           "logo": "./logo/manga/mangaball.png",
           "enabled": true,
           "status": "trusted"
