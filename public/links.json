@@ -12,9 +12,9 @@
           "status": "trusted"
         },
         {
-          "name": "1Flex",
+          "name": "1Flow",
           "url": "https://www.1flow.st/",
-          "logo": "./logo/movies_shows/1flex.png",
+          "logo": "./logo/movies_shows/1flow.png",
           "enabled": true,
           "status": "trusted"
         },
