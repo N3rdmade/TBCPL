@@ -18,7 +18,8 @@ const SKIP_URLS = new Set([
   'https://willow.arlen.icu/',
   'https://stmify.com/',
   'https://shafilm.vip/',
-  'https://wareztuga.io/'
+  'https://wareztuga.io/',
+  'https://www.amcplus.com/login'
 ]);
 
 function normalize(url) {
