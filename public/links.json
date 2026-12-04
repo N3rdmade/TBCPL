@@ -13,7 +13,7 @@
         },
         {
           "name": "1Flex",
-          "url": "https://www.1flex.org/",
+          "url": "https://www.1flow.st/",
           "logo": "./logo/movies_shows/1flex.png",
           "enabled": true,
           "status": "trusted"
@@ -34,7 +34,7 @@
         },
         {
           "name": "Cinelite",
-          "url": "https://cinelite.xyz/",
+          "url": "https://cinelite.st/",
           "logo": "./logo/movies_shows/cinelite-logo.png",
           "enabled": true,
           "status": "trusted"

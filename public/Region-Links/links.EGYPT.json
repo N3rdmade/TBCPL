@@ -54,7 +54,7 @@
         },
         {
           "name": "carateen",
-          "url": "https://topcinema.to/",
+          "url": "https://web.topcinema.to/",
           "logo": "./logo/movies_shows/topcinema.png",
           "status": "new",
           "enabled": true
