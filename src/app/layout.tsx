@@ -8,7 +8,6 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { SiteShaderBackground } from "@/components/shader-background";
 import { GoFundMeBanner } from "@/components/gofundme-banner";
-import { SafetyToast } from "@/components/safety-toast";
 import { CommandPaletteProvider } from "@/components/command-palette";
 import { RegionContextProvider } from "@/components/region-context";
 import { getRegions, buildSearchIndex, DEFAULT_REGION_CODE } from "@/lib/data";
@@ -139,7 +138,6 @@ export default async function RootLayout({
                 <Navbar />
                 {children}
                 <Footer />
-                <SafetyToast />
               </div>
             </CommandPaletteProvider>
           </RegionContextProvider>
