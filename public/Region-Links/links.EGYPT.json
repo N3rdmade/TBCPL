@@ -54,7 +54,7 @@
         },
         {
           "name": "carateen",
-          "url": "https://web.topcinema.to/",
+          "url": "https://topcinemaa.here/",
           "logo": "./logo/movies_shows/topcinema.png",
           "status": "new",
           "enabled": true
@@ -68,7 +68,7 @@
         },
         {
           "name": "DramaCafe",
-          "url": "https://ddramacafe-tv.sbs/",
+          "url": "https://ddramacafe-tv.rent/",
           "logo": "./logo/movies_shows/dramacafe.png",
           "status": "new",
           "enabled": true
