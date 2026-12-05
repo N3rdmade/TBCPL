@@ -101,9 +101,9 @@
           "enabled": true
         },
         {
-          "name": "CinemaCity",
-          "url": "https://cinemacity.cc/",
-          "logo": "./logo/movies_shows/cinemacity.png",
+          "name": "LeMovie",
+          "url": "https://lemovie.site/",
+          "logo": "./logo/movies_shows/lemovie.png",
           "enabled": true
         },
         {
