@@ -32,3 +32,11 @@ Two ways:
 2. **Request page** — use the request form on [tbcpl.lol](https://tbcpl.lol).
 
 Either works. PRs get reviewed before anything ships.
+
+## License
+
+[MIT](LICENSE)
+
+## Socials
+
+[Discord](https://discord.com/invite/BPxzYVY5UU)
