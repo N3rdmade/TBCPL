@@ -131,8 +131,8 @@
           "enabled": true
         },
         {
-          "name": "Phenix Scans",
-          "url": "https://phenix-scans.co/",
+          "name": "PhenixScans",
+          "url": "https://www.phoenixscans.com/",
           "logo": "./logo/manga/phenix-scans.png",
           "enabled": true
         },

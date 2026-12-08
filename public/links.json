@@ -276,8 +276,8 @@
           "enabled": true
         },
         {
-          "name": "AniWaves",
-          "url": "https://aniwaves.tv/",
+          "name": "AniWave",
+          "url": "https://aniwave.ms/",
           "logo": "./logo/anime/aniwave.png",
           "enabled": true
         },

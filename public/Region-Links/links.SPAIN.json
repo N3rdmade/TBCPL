@@ -61,9 +61,9 @@
           "enabled": true
         },
         {
-          "name": "anime ninja",
-          "url": "https://ver2.animeonline.ninja/",
-          "logo": "./logo/anime/anime-ninja.svg",
+          "name": "jkanime",
+          "url": "https://jkanime.net/",
+          "logo": "./logo/anime/jkanime.png",
           "enabled": true
         },
         {
@@ -98,7 +98,7 @@
       "sites": [
         {
           "name": "FutbolLibre",
-          "url": "https://futbol-libres.su/",
+          "url": "https://futbollibrehoy.org/",
           "logo": "./logo/livetv/futbollibre.png",
           "status": "new",
           "enabled": true
