@@ -1,0 +1,733 @@
+{
+  "categories": [
+    {
+      "id": "movies",
+      "name": "Movies & Shows",
+      "sites": [
+        {
+          "name": "1Waves",
+          "url": "https://www.1waves.gd/",
+          "logo": "./logo/movies_shows/1waves.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "1Flow",
+          "url": "https://www.1flow.st/",
+          "logo": "./logo/movies_shows/1flow.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "1Tube",
+          "url": "https://www.1tube.org/",
+          "logo": "./logo/movies_shows/1tube.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "MeowTV",
+          "url": "https://meowtv.ru/",
+          "logo": "./logo/movies_shows/meowtv.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Cinelite",
+          "url": "https://cinelite.st/",
+          "logo": "./logo/movies_shows/cinelite-logo.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "rivo",
+          "url": "https://rivo.st/",
+          "logo": "./logo/movies_shows/rivost.png",
+          "enabled": true,
+          "status": "ok"
+        },
+        {
+          "name": "RiveStream",
+          "url": "https://www.rivestream.app/",
+          "logo": "./logo/movies_shows/rivestream.png",
+          "enabled": true
+        },
+        {
+          "name": "FlickyStream",
+          "url": "https://flickystream.mov/",
+          "logo": "./logo/movies_shows/flickystream.png",
+          "enabled": true
+        },
+        {
+          "name": "CinemaBZ",
+          "url": "https://cinema.army/",
+          "logo": "./logo/movies_shows/cinemabz.png",
+          "enabled": true
+        },
+        {
+          "name": "primeflix",
+          "url": "https://primeflix.to/",
+          "logo": "./logo/movies_shows/primeflix.png",
+          "enabled": true
+        },
+        {
+          "name": "Nepu",
+          "url": "https://nepu.cc/",
+          "logo": "./logo/movies_shows/nepu.png",
+          "enabled": true
+        },
+        {
+          "name": "flixgaze",
+          "url": "https://www.flixgaze.com/",
+          "logo": "./logo/movies_shows/flixgaze.png",
+          "enabled": true
+        },
+        {
+          "name": "Movy",
+          "url": "https://www.movy.sx/",
+          "logo": "./logo/movies_shows/movy.png",
+          "enabled": true
+        },
+        {
+          "name": "Cinejoy",
+          "url": "https://cinejoy.pk/",
+          "logo": "./logo/movies_shows/cinejoy.png",
+          "enabled": true
+        },
+        {
+          "name": "HollyMovieHD",
+          "url": "https://hollymoviehd.cc/",
+          "logo": "./logo/movies_shows/hollymoviehd.png",
+          "enabled": true
+        },
+        {
+          "name": "LeMovie",
+          "url": "https://lemovie.site/",
+          "logo": "./logo/movies_shows/lemovie.png",
+          "enabled": true
+        },
+        {
+          "name": "onlyflix",
+          "url": "https://onlyflix.to/",
+          "logo": "./logo/movies_shows/onlyflix.png",
+          "enabled": true
+        },
+        {
+          "name": "popcorn",
+          "url": "https://bingr.st/",
+          "logo": "./logo/movies_shows/bingr.png",
+          "enabled": true
+        },
+        {
+          "name": "popcorn",
+          "url": "https://popcornmovies.st/",
+          "logo": "./logo/movies_shows/popcornmovies.png",
+          "enabled": true
+        },
+        {
+          "name": "lookmovie2",
+          "url": "https://www.lookmovie2.to/",
+          "logo": "./logo/movies_shows/lookmovie2.png",
+          "enabled": true,
+          "status": "ok"
+        },
+        {
+          "name": "Dulo",
+          "url": "https://dulo.mov/",
+          "logo": "./logo/movies_shows/dulo.png",
+          "enabled": true
+        },
+        {
+          "name": "StreamingUnity",
+          "url": "https://streamingunity.day/",
+          "logo": "./logo/movies_shows/streamingcommunityz.png",
+          "enabled": true
+        },
+        {
+          "name": "netplayz",
+          "url": "https://netplayz.top/",
+          "logo": "./logo/movies_shows/netplayz.png",
+          "enabled": true
+        },
+        {
+          "name": "atlantic",
+          "url": "https://atlantic.bz/",
+          "logo": "./logo/movies_shows/atlantic.png",
+          "enabled": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "sites": [
+        {
+          "name": "ReAnime",
+          "url": "https://reanime.cz/",
+          "logo": "./logo/anime/reanime.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "animepahe",
+          "url": "https://animepahe.pw/",
+          "logo": "./logo/anime/animepahe.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Anikoto",
+          "url": "https://anikototv.bz/",
+          "logo": "./logo/anime/anikoto.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Enma",
+          "url": "https://www.enma.lol",
+          "logo": "./logo/anime/enma.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Miruro",
+          "url": "https://www.miruro.to",
+          "logo": "./logo/anime/miruro.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "anipm",
+          "url": "https://ani.pm/",
+          "logo": "./logo/anime/anipm.png",
+          "enabled": true
+        },
+        {
+          "name": "anidream",
+          "url": "https://anidream.to/",
+          "logo": "./logo/anime/anidream.png",
+          "enabled": true
+        },
+        {
+          "name": "gotaku",
+          "url": "https://gotaku.to/",
+          "logo": "./logo/anime/gotaku.png",
+          "enabled": true
+        },
+        {
+          "name": "AnimeNexus",
+          "url": "https://anime.nexus/",
+          "logo": "./logo/anime/animenexus.png",
+          "enabled": true
+        },
+        {
+          "name": "Anikage",
+          "url": "https://anikage.cc/home",
+          "logo": "./logo/anime/anikage.png",
+          "enabled": true
+        },
+        {
+          "name": "AniDap",
+          "url": "https://anidap.lol/",
+          "logo": "./logo/anime/anidap.png",
+          "enabled": true
+        },
+        {
+          "name": "jjba",
+          "url": "https://jjba.lol/",
+          "logo": "./logo/anime/jjba.png",
+          "enabled": true
+        },
+        {
+          "name": "Aniflix",
+          "url": "https://aniflix.uno/",
+          "logo": "./logo/anime/aniflix.png",
+          "enabled": true
+        },
+        {
+          "name": "Animex",
+          "url": "https://animex.one/home",
+          "logo": "./logo/anime/animex.png",
+          "enabled": true
+        },
+        {
+          "name": "Anistream",
+          "url": "https://anistream.one",
+          "logo": "./logo/anime/anistream.png",
+          "enabled": true
+        },
+        {
+          "name": "KickAssAnime",
+          "url": "https://kaa.lt/",
+          "logo": "./logo/anime/kickassanime.png",
+          "enabled": true
+        },
+        {
+          "name": "AniClover",
+          "url": "https://aniclover.cc/",
+          "logo": "./logo/anime/aniclover.png",
+          "enabled": true
+        },
+        {
+          "name": "Justanime",
+          "url": "https://justanime.to/",
+          "logo": "./logo/anime/justanime.png",
+          "enabled": true
+        },
+        {
+          "name": "AniWaves",
+          "url": "https://aniwaves.tv/",
+          "logo": "./logo/anime/aniwave.png",
+          "enabled": true
+        },
+        {
+          "name": "Animeheaven",
+          "url": "https://animeheaven.me/",
+          "logo": "./logo/anime/animeheaven.png",
+          "enabled": true
+        },
+        {
+          "name": "Anitaku",
+          "url": "https://anitaku.io/",
+          "logo": "./logo/anime/anitaku.png",
+          "enabled": true
+        },
+        {
+          "name": "Lunar",
+          "url": "https://lunarx.to/",
+          "logo": "./logo/anime/lunaranime.png",
+          "enabled": true
+        },
+        {
+          "name": "FAnime",
+          "url": "https://fanime.tv/",
+          "logo": "./logo/anime/fanimetv.png",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "manga",
+      "name": "Manga",
+      "sites": [
+        {
+          "name": "MangaBall",
+          "url": "https://mangaball.net/",
+          "logo": "./logo/manga/mangaball.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Atsu",
+          "url": "https://atsu.moe/",
+          "logo": "./logo/manga/atsumaru.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Onisaga",
+          "url": "https://onisaga.com/",
+          "logo": "./logo/manga/onisaga.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Kagane",
+          "url": "https://kagane.org/",
+          "logo": "./logo/manga/kagane.png",
+          "enabled": true
+        },
+        {
+          "name": "AquaManga",
+          "url": "https://aquareader.org/",
+          "logo": "./logo/manga/aquamanga.png",
+          "enabled": true
+        },
+        {
+          "name": "Comick",
+          "url": "https://comick.dev/",
+          "logo": "./logo/manga/comick.png",
+          "enabled": true
+        },
+        {
+          "name": "Comix",
+          "url": "https://comix.to/",
+          "logo": "./logo/manga/comix.png",
+          "enabled": true
+        },
+        {
+          "name": "MangaDot",
+          "url": "https://mangadot.net/",
+          "logo": "./logo/manga/mangadot.png",
+          "enabled": true
+        },
+        {
+          "name": "MangaBuddy",
+          "url": "https://mangabuddy1.co.uk/",
+          "logo": "./logo/manga/mangabuddy.png",
+          "enabled": true
+        },
+        {
+          "name": "Qtoon",
+          "url": "https://qtoon.org/",
+          "logo": "./logo/manga/qtoon.png",
+          "enabled": true
+        },
+        {
+          "name": "SpecterScans",
+          "url": "https://specterscans.com/",
+          "logo": "./logo/manga/specterscans.png",
+          "enabled": true
+        },
+        {
+          "name": "Mangago",
+          "url": "https://mangago.me/",
+          "logo": "./logo/manga/mangago.png",
+          "enabled": true
+        },
+        {
+          "name": "MangaFire",
+          "url": "https://mangafire.to/home",
+          "logo": "./logo/manga/mangafire.png",
+          "enabled": true
+        },
+        {
+          "name": "AllManga",
+          "url": "https://allmanga.to/",
+          "logo": "./logo/manga/allmanga.png",
+          "enabled": true
+        },
+        {
+          "name": "MangaKakalot",
+          "url": "https://www.mangagoku.com/",
+          "logo": "./logo/manga/mangakakalot.png",
+          "enabled": true
+        },
+        {
+          "name": "AsuraComic",
+          "url": "https://asurascans.com/",
+          "logo": "./logo/manga/asuracomic.png",
+          "enabled": true
+        },
+        {
+          "name": "batcave",
+          "url": "https://batcave.biz/",
+          "logo": "./logo/manga/batcave.png",
+          "enabled": true
+        },
+        {
+          "name": "ReadComicOnline",
+          "url": "https://readcomicsonline.ru/",
+          "logo": "./logo/manga/readcomiconline.png",
+          "enabled": true
+        },
+        {
+          "name": "MangaHub",
+          "url": "https://mangahub.io/",
+          "logo": "./logo/manga/mangahub.png",
+          "enabled": true
+        },
+        {
+          "name": "WeebCentral",
+          "url": "https://weebcentral.com/",
+          "logo": "./logo/manga/weebcentral.png",
+          "enabled": true
+        },
+        {
+          "name": "MangaKatana",
+          "url": "https://mangakatana.com/",
+          "logo": "./logo/manga/mangakatana.png",
+          "enabled": true
+        },
+        {
+          "name": "AnimeZ",
+          "url": "https://mgread.io/",
+          "logo": "./logo/anime/animez.png",
+          "enabled": true
+        },
+        {
+          "name": "Mangaxo",
+          "url": "https://mangaxo.com/home",
+          "logo": "./logo/manga/mangaxo.png",
+          "enabled": true
+        },
+        {
+          "name": "AllManga",
+          "url": "https://allmanga.to/",
+          "logo": "./logo/anime/allmanga.png",
+          "enabled": true
+        },
+        {
+          "name": "King of Shojo",
+          "url": "https://kingofshojo.com",
+          "logo": "./logo/manga/kingofshojo.png",
+          "enabled": true,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "livetv",
+      "name": "Live TV & Sports",
+      "sites": [
+        {
+          "name": "DaddyLive",
+          "url": "https://thedaddy.li/",
+          "logo": "./logo/livetv/daddylive.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "DAMITV",
+          "url": "https://ondemand.st/",
+          "logo": "./logo/livetv/damitv.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Streamed.PK",
+          "url": "https://streamed.pk/",
+          "logo": "./logo/livetv/streamed.png",
+          "enabled": true,
+          "status": "trusted"
+        },
+        {
+          "name": "Sport+",
+          "url": "https://en97.sportplus.watch/",
+          "logo": "https://cdn.apigodata.com/sp-imgs/logo.svg",
+          "enabled": true
+        },
+        {
+          "name": "TheTvApp",
+          "url": "https://thetvapp.plus/",
+          "logo": "./logo/livetv/tvappto.png",
+          "enabled": true
+        },
+        {
+          "name": "NTVStream",
+          "url": "https://ntv.cx",
+          "logo": "./logo/livetv/ntvstream.png",
+          "enabled": true
+        },
+        {
+          "name": "PublicIPTV",
+          "url": "https://publiciptv.com/",
+          "logo": "./logo/livetv/publiciptv.png",
+          "enabled": true
+        },
+        {
+          "name": "StreamEast",
+          "url": "https://streamking.cx/",
+          "logo": "./logo/livetv/streameast.png",
+          "enabled": true
+        },
+        {
+          "name": "iStreamEast",
+          "url": "https://streameast.cool/",
+          "logo": "./logo/livetv/istreameast.png",
+          "enabled": true
+        },
+        {
+          "name": "SportSurge",
+          "url": "https://v2.sportsurge.net/",
+          "logo": "./logo/livetv/streamsurge.png",
+          "enabled": true
+        },
+        {
+          "name": "TV Garden",
+          "url": "https://famelack.com/",
+          "logo": "./logo/livetv/tvgarden.png",
+          "enabled": true
+        },
+        {
+          "name": "RiveStream Sports",
+          "url": "https://www.rivestream.app/",
+          "logo": "./logo/movies_shows/rivestream.png",
+          "enabled": true
+        },
+        {
+          "name": "Sportsbite",
+          "url": "https://sportsbite.org/",
+          "logo": "./logo/livetv/sportsbite.png",
+          "enabled": true
+        },
+        {
+          "name": "Stmify",
+          "url": "https://stmify.com/",
+          "logo": "./logo/livetv/stmify.png",
+          "enabled": true
+        },
+        {
+          "name": "ppv.to",
+          "url": "https://ppv.st/",
+          "logo": "./logo/livetv/ppv.png",
+          "enabled": true
+        },
+        {
+          "name": "goalzen",
+          "url": "https://www.goalzen.site/",
+          "logo": "./logo/livetv/goalzen.png",
+          "enabled": true
+        },
+        {
+          "name": "fifstream1",
+          "url": "https://fifstream1.gt.tc/",
+          "logo": "./logo/livetv/fifstream1.png",
+          "enabled": true
+        },
+        {
+          "name": "freetvgarden",
+          "url": "https://freetvgarden.com/",
+          "logo": "./logo/livetv/freetvgarden.png",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "name": "Paid Services",
+      "sites": [
+        {
+          "name": "Disney+",
+          "url": "https://www.disneyplus.com/identity/login/",
+          "logo": "./logo/paid_apps/disney+.png",
+          "enabled": true
+        },
+        {
+          "name": "Shudder",
+          "url": "https://watch.shudder.com/",
+          "logo": "./logo/paid_apps/shudder.png",
+          "enabled": true
+        },
+        {
+          "name": "Hulu",
+          "url": "https://auth.hulu.com/web/login/",
+          "logo": "./logo/paid_apps/hulu.png",
+          "enabled": true
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/",
+          "logo": "./logo/paid_apps/netflix.png",
+          "enabled": true
+        },
+        {
+          "name": "Viki",
+          "url": "https://www.viki.com/",
+          "logo": "./logo/paid_apps/viki.png",
+          "enabled": true
+        },
+        {
+          "name": "MAX",
+          "url": "https://www.hbomax.com/",
+          "logo": "https://www.hbomax.com/img/hbomax/logo_nav_bar.png",
+          "enabled": true
+        },
+        {
+          "name": "Apple TV+",
+          "url": "https://tv.apple.com/",
+          "logo": "./logo/paid_apps/appletv.png",
+          "enabled": true
+        },
+        {
+          "name": "Amazon Prime",
+          "url": "https://www.amazon.com/gp/video/collection/IncludedwithPrime",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg",
+          "enabled": true
+        },
+        {
+          "name": "Paramount+",
+          "url": "https://www.paramountplus.com/account/signin/",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/1920px-Paramount_Plus.svg.png?_=20210312064352",
+          "enabled": true
+        },
+        {
+          "name": "Crunchyroll",
+          "url": "https://sso.crunchyroll.com/",
+          "logo": "./logo/paid_apps/cruncyroll.png",
+          "enabled": true
+        },
+        {
+          "name": "MGM+",
+          "url": "https://www.mgmplus.com/",
+          "logo": "./logo/paid_apps/mgm+.png",
+          "enabled": true
+        },
+        {
+          "name": "Peacock",
+          "url": "https://www.peacocktv.com/start",
+          "logo": "./logo/paid_apps/Peacock.png",
+          "enabled": true
+        },
+        {
+          "name": "AMC+",
+          "url": "https://www.amcplus.com/login",
+          "logo": "./logo/paid_apps/amc+.png",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "name": "Apps",
+      "sites": [
+        {
+          "name": "VyseTV",
+          "url": "https://vysetv.cc/",
+          "logo": "./logo/apps/vysetv.png",
+          "status": "new"
+        },
+        {
+          "name": "BeeTV",
+          "url": "https://beetvs.com.co/",
+          "logo": "./logo/apps/beetv.png",
+          "enabled": true
+        },
+        {
+          "name": "HDO Box",
+          "url": "https://hdobox.net/",
+          "logo": "./logo/apps/hdobox.png",
+          "enabled": true
+        },
+        {
+          "name": "MovieBox",
+          "url": "https://www.moviesbox.com.co/home/",
+          "logo": "./logo/apps/moviebox.png",
+          "enabled": true
+        },
+        {
+          "name": "NetMirror",
+          "url": "https://netmirror.gg/2/en",
+          "logo": "./logo/apps/netmirror.png",
+          "enabled": true
+        },
+        {
+          "name": "PikaShow",
+          "url": "https://pikashowtv.in/",
+          "logo": "./logo/apps/pikashow.png",
+          "enabled": true
+        },
+        {
+          "name": "MobiFlix",
+          "url": "https://mobiflix.net/",
+          "logo": "./logo/apps/mobiflix.png",
+          "enabled": true
+        },
+        {
+          "name": "YouCine",
+          "url": "https://youcineapkpro.com/",
+          "logo": "./logo/livetv/youcine.webp",
+          "enabled": true,
+          "status": "new"
+        },
+        {
+          "name": "PlayFy",
+          "url": "https://playfy.live/",
+          "logo": "./logo/apps/playfy.png",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

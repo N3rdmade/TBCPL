@@ -1,0 +1,254 @@
+{
+  "categories": [
+    {
+      "id": "movies",
+      "name": "Movies & Shows",
+      "sites": [
+        {
+          "name": "Filman",
+          "url": "https://filman.cc/",
+          "logo": "./logo/movies_shows/filmancc.png",
+          "enabled": true
+        },
+        {
+          "name": "CDA-HD",
+          "url": "https://cda-hd.cc",
+          "logo": "./logo/movies_shows/cda-hd.png",
+          "enabled": true
+        },
+        {
+          "name": "Ekino",
+          "url": "https://ekino.ws/",
+          "logo": "./logo/movies_shows/ekinotv.png",
+          "enabled": true
+        },
+        {
+          "name": "Obejrzyj",
+          "url": "https://obejrzyj.to/",
+          "logo": "./logo/movies_shows/obejrzyj.png",
+          "enabled": true
+        },
+        {
+          "name": "zaluknij",
+          "url": "https://zaluknij.cc/",
+          "logo": "./logo/movies_shows/zaluknij.png",
+          "enabled": true
+        },
+        {
+          "name": "bajeczki24",
+          "url": "https://bajeczki24.pl/",
+          "logo": "./logo/movies_shows/bajeczki24.png",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "sites": [
+        {
+          "name": "Oglądaj Anime",
+          "url": "https://ogladajanime.pl",
+          "logo": "./logo/anime/ogladajanime.png",
+          "enabled": true
+        },
+        {
+          "name": "docchi",
+          "url": "https://docchi.pl/",
+          "logo": "./logo/anime/docchi.png",
+          "enabled": true
+        },
+        {
+          "name": "Shinden",
+          "url": "https://shinden.pl/",
+          "logo": "./logo/anime/shinden.png",
+          "enabled": true
+        },
+        {
+          "name": "NaszeAnime",
+          "url": "https://naszeanime.pl/",
+          "logo": "./logo/anime/naszeanime.png",
+          "status": "new",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "manga",
+      "name": "Manga",
+      "sites": [
+        {
+          "name": "Shinden",
+          "url": "https://shinden.pl/",
+          "logo": "./logo/anime/shinden.png",
+          "status": "new",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "livetv",
+      "name": "Live TV & Sports",
+      "sites": [
+        {
+          "name": "TV.Eddit.Me",
+          "url": "https://tv.eddit.me/",
+          "logo": "./logo/livetv/tveddit.png",
+          "enabled": true
+        },
+        {
+          "name": "FreeStream-live1h",
+          "url": "https://freestreams-live1j.pk/",
+          "logo": "./logo/livetv/fsl.png",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "name": "Paid Services",
+      "sites": [
+        {
+          "name": "Disney+",
+          "url": "https://www.disneyplus.com/identity/login/",
+          "logo": "./logo/paid_apps/disney+.png",
+          "enabled": true
+        },
+        {
+          "name": "Shudder",
+          "url": "https://watch.shudder.com/",
+          "logo": "./logo/paid_apps/shudder.png",
+          "enabled": true
+        },
+        {
+          "name": "Hulu",
+          "url": "https://auth.hulu.com/web/login/",
+          "logo": "./logo/paid_apps/hulu.png",
+          "enabled": true
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/",
+          "logo": "./logo/paid_apps/netflix.png",
+          "enabled": true
+        },
+        {
+          "name": "Viki",
+          "url": "https://www.viki.com/",
+          "logo": "./logo/paid_apps/viki.png",
+          "enabled": true
+        },
+        {
+          "name": "MAX",
+          "url": "https://www.hbomax.com/",
+          "logo": "https://www.hbomax.com/img/hbomax/logo_nav_bar.png",
+          "enabled": true
+        },
+        {
+          "name": "Apple TV+",
+          "url": "https://tv.apple.com/",
+          "logo": "./logo/paid_apps/appletv.png",
+          "enabled": true
+        },
+        {
+          "name": "Amazon Prime",
+          "url": "https://www.amazon.com/gp/video/collection/IncludedwithPrime",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg",
+          "enabled": true
+        },
+        {
+          "name": "Paramount+",
+          "url": "https://www.paramountplus.com/account/signin/",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/1920px-Paramount_Plus.svg.png?_=20210312064352",
+          "enabled": true
+        },
+        {
+          "name": "Crunchyroll",
+          "url": "https://sso.crunchyroll.com/",
+          "logo": "./logo/paid_apps/cruncyroll.png",
+          "enabled": true
+        },
+        {
+          "name": "MGM+",
+          "url": "https://www.mgmplus.com/",
+          "logo": "./logo/paid_apps/mgm+.png",
+          "enabled": true
+        },
+        {
+          "name": "Peacock",
+          "url": "https://www.peacocktv.com/start",
+          "logo": "./logo/paid_apps/Peacock.png",
+          "enabled": true
+        },
+        {
+          "name": "AMC+",
+          "url": "https://www.amcplus.com/login",
+          "logo": "./logo/paid_apps/amc+.png",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "name": "Apps",
+      "sites": [
+        {
+          "name": "FlowFlix",
+          "url": "https://flowflix.vercel.app/",
+          "logo": "./logo/apps/flowflix.png",
+          "status": "new",
+          "enabled": true
+        },
+        {
+          "name": "PureVideo",
+          "url": "https://majusss.github.io/",
+          "logo": "./logo/apps/purevideo.png",
+          "status": "new",
+          "enabled": true
+        },
+        {
+          "name": "Playtorrio",
+          "url": "https://vysetv.cc/",
+          "logo": "./logo/apps/playtorrio.png",
+          "enabled": true
+        },
+        {
+          "name": "HDO Box",
+          "url": "https://hdobox.net/",
+          "logo": "./logo/apps/hdobox.png",
+          "enabled": true
+        },
+        {
+          "name": "BeeTV",
+          "url": "https://beetvs.com.co/",
+          "logo": "./logo/apps/beetv.png",
+          "enabled": true
+        },
+        {
+          "name": "MovieBox",
+          "url": "https://www.moviesbox.com.co/home/",
+          "logo": "./logo/apps/moviebox.png",
+          "enabled": true
+        },
+        {
+          "name": "NetMirror",
+          "url": "https://netmirror.gg/2/en",
+          "logo": "./logo/apps/netmirror.png",
+          "enabled": true
+        },
+        {
+          "name": "PikaShow",
+          "url": "https://pikashowtv.in/",
+          "logo": "./logo/apps/pikashow.png",
+          "enabled": true
+        },
+        {
+          "name": "PlayFy",
+          "url": "https://playfy.live/",
+          "logo": "./logo/apps/playfy.png",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}
