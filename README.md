@@ -39,4 +39,4 @@ Either works. PRs get reviewed before anything ships.
 
 ## Socials
 
-[Discord](https://discord.com/invite/BPxzYVY5UU)
+[Discord](https://discord.com/invite/bazxR8fA43)
