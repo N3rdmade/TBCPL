@@ -113,13 +113,13 @@
           "enabled": true
         },
         {
-          "name": "popcorn",
+          "name": "bingr",
           "url": "https://bingr.st/",
           "logo": "./logo/movies_shows/bingr.png",
           "enabled": true
         },
         {
-          "name": "popcorn",
+          "name": "popcornmovies",
           "url": "https://popcornmovies.st/",
           "logo": "./logo/movies_shows/popcornmovies.png",
           "enabled": true
