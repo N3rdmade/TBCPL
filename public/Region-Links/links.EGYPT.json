@@ -68,7 +68,7 @@
         },
         {
           "name": "DramaCafe",
-          "url": "https://ddramacafe-tv.icu/",
+          "url": "https://ddramacafe-tv.rest/",
           "logo": "./logo/movies_shows/dramacafe.png",
           "status": "new",
           "enabled": true
