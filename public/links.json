@@ -60,7 +60,7 @@
         },
         {
           "name": "CinemaBZ",
-          "url": "https://cinema.com.ph/",
+          "url": "https://pinoycinema.net/",
           "logo": "./logo/movies_shows/cinemabz.png",
           "enabled": true
         },
@@ -473,7 +473,7 @@
       "sites": [
         {
           "name": "DaddyLive",
-          "url": "https://thedaddy.li/",
+          "url": "https://dlstreams.pk/",
           "logo": "./logo/livetv/daddylive.png",
           "enabled": true,
           "status": "trusted"
@@ -500,7 +500,7 @@
         },
         {
           "name": "TheTvApp",
-          "url": "https://thetvapp.plus/",
+          "url": "https://new.thetvapp.plus/",
           "logo": "./logo/livetv/tvappto.png",
           "enabled": true
         },
