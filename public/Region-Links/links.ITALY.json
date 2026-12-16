@@ -12,13 +12,13 @@
         },
         {
           "name": "Altadefinizione",
-          "url": "https://summerlandfestival.it/",
+          "url": "https://altadefinizionefilmit.skin/",
           "logo": "./logo/movies_shows/altadefinizione.png",
           "enabled": true
         },
         {
           "name": "streamingcommunityz",
-          "url": "https://streamingcommunityz.meme/",
+          "url": "https://streamingcommunityz.eat/",
           "logo": "./logo/movies_shows/streamingcommunityz.png",
           "status": "new",
           "enabled": true
