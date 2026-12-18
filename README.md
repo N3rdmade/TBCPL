@@ -15,6 +15,10 @@ It's private now.
 
 A bunch of people were cloning the site, claiming to be the real TBCPL, and spreading fake links stuffed with malware and viruses. To make that harder, the frontend source is no longer public.
 
+<p align="center">
+    <img width="900" height="500" alt="Screenshot 2026-12-18 at 10 34 07 PM" src="https://github.com/user-attachments/assets/4df3919d-f74f-4488-aa2e-5ea6e6cd5f85" />
+</p>
+
 ## What's in this repo
 
 Just the data the site reads:
