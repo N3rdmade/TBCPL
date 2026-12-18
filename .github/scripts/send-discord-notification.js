@@ -149,13 +149,12 @@ async function main() {
     });
   }
 
-  const mentions = '<@1141729666160402565>';
   const summary = [
     `Found **${originalBroken.length}** broken link(s).`,
     fixed.length > 0 ? `Auto-fixed **${fixed.length}** ✅` : null,
     unresolved.length > 0 ? `**${unresolved.length}** still need attention ⚠️` : 'All resolved 🎉',
   ].filter(Boolean).join(' · ');
-  const content = `${mentions}\n⚠️ **Link Checker Alert**\n${summary}`;
+  const content = `⚠️ **Link Checker Alert**\n${summary}`;
 
   function embedSize(e) {
     let s = (e.title || '').length + (e.description || '').length;

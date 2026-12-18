@@ -129,13 +129,19 @@
           "name": "1tamilblasters",
           "url": "https://www.1tamilblasters.shop/",
           "logo": "./logo/movies_shows/1tamilblasters.png",
-          "enabled": true,
-          "status": "new"
+          "enabled": true
         },
         {
           "name": "cinephile",
           "url": "https://cinephile.live/",
           "logo": "./logo/movies_shows/cinephile.png",
+          "enabled": true,
+          "status": "new"
+        },
+        {
+          "name": "hindidrama",
+          "url": "https://hindidrama.net/",
+          "logo": "./logo/movies_shows/hindidrama.png",
           "enabled": true,
           "status": "new"
         }
@@ -237,6 +243,12 @@
           "name": "AnimeSogo",
           "url": "https://animesogo.to/home",
           "logo": "./logo/anime/anime-sogo.png",
+          "enabled": true
+        },
+        {
+          "name": "animerulz",
+          "url": "https://animerulz.co.in/",
+          "logo": "./logo/anime/animerulz.png",
           "enabled": true
         }
       ]

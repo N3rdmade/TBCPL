@@ -60,7 +60,7 @@
         },
         {
           "name": "CinemaBZ",
-          "url": "https://pinoycinema.net/",
+          "url": "https://cinema.bz/",
           "logo": "./logo/movies_shows/cinemabz.png",
           "enabled": true
         },
@@ -153,8 +153,14 @@
           "name": "atlantic",
           "url": "https://atlantic.bz/",
           "logo": "./logo/movies_shows/atlantic.png",
+          "enabled": true
+        },
+        {
+          "name": "cnoto",
+          "url": "https://beta.cno.to/",
+          "logo": "./logo/movies_shows/cnoto.png",
           "enabled": true,
-          "status": "ok"
+          "status": "new"
         }
       ]
     },
@@ -277,7 +283,7 @@
         },
         {
           "name": "AniWave",
-          "url": "https://aniwave.ms/",
+          "url": "https://aniwave.cx/",
           "logo": "./logo/anime/aniwave.png",
           "enabled": true
         },
@@ -462,6 +468,13 @@
           "name": "King of Shojo",
           "url": "https://kingofshojo.com",
           "logo": "./logo/manga/kingofshojo.png",
+          "enabled": true,
+          "status": "new"
+        },
+        {
+          "name": "MangakIO",
+          "url": "https://mangak.io/home",
+          "logo": "./logo/manga/mangakio.png",
           "enabled": true,
           "status": "new"
         }
