@@ -130,7 +130,7 @@
         {
           "name": "MAX",
           "url": "https://www.hbomax.com/",
-          "logo": "https://www.hbomax.com/img/hbomax/logo_nav_bar.png",
+          "logo": "./logo/paid_apps/max.png",
           "enabled": true
         },
         {
@@ -142,13 +142,13 @@
         {
           "name": "Amazon Prime",
           "url": "https://www.amazon.com/gp/video/collection/IncludedwithPrime",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg",
+          "logo": "./logo/paid_apps/amazon-prime.svg",
           "enabled": true
         },
         {
           "name": "Paramount+",
           "url": "https://www.paramountplus.com/account/signin/",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/1920px-Paramount_Plus.svg.png?_=20210312064352",
+          "logo": "./logo/paid_apps/paramount-plus.png",
           "enabled": true
         },
         {
