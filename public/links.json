@@ -62,7 +62,7 @@
           "name": "CinemaBZ",
           "url": "https://cinema.bz/",
           "logo": "./logo/movies_shows/cinemabz.png",
-          "enabled": true
+          "enabled": false
         },
         {
           "name": "primeflix",
