@@ -18,7 +18,7 @@
         },
         {
           "name": "streamingcommunityz",
-          "url": "https://streamingcommunityz.how/",
+          "url": "https://streamingcommunityz.phd/",
           "logo": "./logo/movies_shows/streamingcommunityz.png",
           "status": "new",
           "enabled": true
@@ -38,7 +38,7 @@
       "sites": [
         {
           "name": "animeunity",
-          "url": "https://www.animeunity.co/",
+          "url": "https://animeunity.cx/",
           "logo": "./logo/anime/animeunity.png",
           "enabled": true
         },
