@@ -156,9 +156,9 @@
           "enabled": true
         },
         {
-          "name": "cnoto",
-          "url": "https://beta.cno.to/",
-          "logo": "./logo/movies_shows/cnoto.png",
+          "name": "flicx",
+          "url": "https://fli.cx/",
+          "logo": "./logo/movies_shows/flicx.png",
           "enabled": true,
           "status": "new"
         }
@@ -243,6 +243,12 @@
           "name": "jjba",
           "url": "https://jjba.lol/",
           "logo": "./logo/anime/jjba.png",
+          "enabled": true
+        },
+        {
+          "name": "anigato",
+          "url": "https://anigato.lol//",
+          "logo": "./logo/anime/anigato.png",
           "enabled": true
         },
         {

@@ -15,6 +15,12 @@
           "name": "Kinogo",
           "url": "https://kinogo.fit/",
           "logo": "./logo/movies_shows/noavatar.png",
+          "enabled": true
+        },
+        {
+          "name": "blackmovie",
+          "url": "https://black.movie/ru/",
+          "logo": "./logo/movies_shows/blackmovie.svg",
           "status": "new",
           "enabled": true
         }

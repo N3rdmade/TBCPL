@@ -77,6 +77,12 @@
           "url": "https://vww.animeflv.one/",
           "logo": "./logo/anime/animeflv.png",
           "enabled": true
+        },
+        {
+          "name": "latanime",
+          "url": "https://latanime.org/",
+          "logo": "./logo/anime/latanime.png",
+          "enabled": true
         }
       ]
     },
