@@ -312,9 +312,9 @@
           "enabled": true
         },
         {
-          "name": "FAnime",
-          "url": "https://aniv.tv/",
-          "logo": "./logo/anime/fanimetv.png",
+          "name": "anivault",
+          "url": "https://www.anivault.co/",
+          "logo": "./logo/anime/anivault.svg",
           "enabled": true
         }
       ]
