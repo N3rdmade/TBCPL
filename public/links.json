@@ -84,7 +84,7 @@
         },
         {
           "name": "Movy",
-          "url": "https://movy.fyi/",
+          "url": "http://movy.sc/",
           "logo": "./logo/movies_shows/movy.png",
           "enabled": true
         },
